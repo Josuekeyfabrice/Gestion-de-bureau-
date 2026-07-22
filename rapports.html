@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>
+Aigle Royal | Rapports
+</title>
+
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+<div class="dashboard-container">
+
+
+
+<aside class="sidebar">
+
+
+<div class="logo-area">
+
+
+<img src="image/LOGO-1.jpg">
+
+
+<h2>
+AIGLE ROYAL
+</h2>
+
+
+<p>
+GESTION RAPPORTS
+</p>
+
+
+</div>
+
+
+
+
+
+<ul>
+
+
+<li>
+
+<a href="dashboard.html">
+
+<i class="fa fa-home"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+
+
+
+<li class="active">
+
+<a href="rapports.html">
+
+<i class="fa fa-file-lines"></i>
+
+Rapports
+
+</a>
+
+</li>
+
+
+
+</ul>
+
+
+
+</aside>
+
+
+
+
+
+
+
+
+
+<main class="main">
+
+
+
+<header class="top-header">
+
+
+<div>
+
+<h1>
+
+Gestion des rapports
+
+</h1>
+
+
+<p>
+
+Création et archivage administratif
+
+</p>
+
+
+</div>
+
+
+</header>
+
+
+
+
+
+
+
+
+<!-- CREATION RAPPORT -->
+
+
+<div class="box">
+
+
+<h2>
+
+<i class="fa fa-plus"></i>
+
+Créer un rapport
+
+</h2>
+
+
+
+<form id="formRapport">
+
+
+
+
+
+<label>
+
+Titre du rapport
+
+</label>
+
+
+<input
+
+type="text"
+
+id="titreRapport"
+
+required>
+
+
+
+
+
+
+
+<label>
+
+Catégorie
+
+</label>
+
+
+<select id="categorieRapport">
+
+
+<option>
+Administration
+</option>
+
+
+<option>
+Finance
+</option>
+
+
+<option>
+Activités
+</option>
+
+
+<option>
+Réunion
+</option>
+
+
+<option>
+Autre
+</option>
+
+
+</select>
+
+
+
+
+
+
+
+<label>
+
+Contenu du rapport
+
+</label>
+
+
+
+<textarea
+
+id="contenuRapport"
+
+rows="8"
+
+required>
+
+</textarea>
+
+
+
+
+
+
+
+<button class="actions-btn">
+
+
+<i class="fa fa-save"></i>
+
+Publier le rapport
+
+
+</button>
+
+
+
+</form>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<!-- HISTORIQUE -->
+
+
+<div class="box">
+
+
+<h2>
+
+<i class="fa fa-history"></i>
+
+Historique des rapports
+
+</h2>
+
+
+
+<div id="listeRapports">
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+</main>
+
+
+
+</div>
+
+
+
+
+
+
+
+<script src="js/config.js"></script>
+
+<script src="js/app.js"></script>
+
+<script src="js/rapports.js"></script>
+
+<script src="js/langue.js"></script>
+
+</body>
+
+
+</html>

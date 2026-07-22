@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>
+Aigle Royal Bureaux | Dashboard
+</title>
+
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+</head>
+
+
+<body>
+
+
+<div class="dashboard-container">
+
+
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+
+<div class="logo-area">
+
+
+<img src="image/LOGO-1.jpg" alt="Logo Aigle Royal">
+
+
+<h2>
+AIGLE ROYAL
+</h2>
+
+
+<p>
+BUREAUX MANAGEMENT
+</p>
+
+
+</div>
+
+
+
+
+
+<ul>
+
+
+<li class="active">
+
+<a href="dashboard.html">
+
+<i class="fa fa-home"></i>
+
+<span data-lang="dashboard">
+Dashboard
+</span>
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="membres.html">
+
+<i class="fa fa-users"></i>
+
+<span data-lang="membres">
+Membres
+</span>
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="utilisateurs.html">
+
+<i class="fa fa-user-shield"></i>
+
+<span data-lang="utilisateurs">
+Utilisateurs
+</span>
+
+</a>
+
+</li>
+
+
+
+
+
+<li>
+
+<a href="presence.html">
+
+<i class="fa fa-calendar-check"></i>
+
+<span data-lang="presences">
+Présences
+</span>
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="rapports.html">
+
+<i class="fa fa-file-lines"></i>
+
+<span data-lang="rapports">
+Rapports
+</span>
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="emails.html">
+
+<i class="fa fa-envelope"></i>
+
+<span data-lang="emails">
+Emails
+</span>
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="messages.html">
+
+<i class="fa fa-comments"></i>
+
+<span data-lang="messages">
+Messages
+</span>
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="reunions.html">
+
+<i class="fa fa-video"></i>
+
+<span data-lang="reunions">
+Réunions
+</span>
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="documents.html">
+
+<i class="fa fa-folder"></i>
+
+<span data-lang="documents">
+Documents
+</span>
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="salaires.html">
+
+<i class="fa fa-money-bill"></i>
+
+<span data-lang="salaires">
+Salaires
+</span>
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="calendrier.html">
+
+<i class="fa fa-calendar"></i>
+
+<span data-lang="calendrier">
+Calendrier
+</span>
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="profil.html">
+
+<i class="fa fa-user"></i>
+
+<span data-lang="profil">
+Profil
+</span>
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="parametres.html">
+
+<i class="fa fa-gear"></i>
+
+<span data-lang="parametres">
+Paramètres
+</span>
+
+</a>
+
+</li>
+
+
+
+</ul>
+
+
+</aside>
+<!-- CONTENU PRINCIPAL -->
+
+
+<main class="main">
+
+
+
+
+
+<!-- HEADER -->
+
+
+<header class="top-header">
+
+
+<div>
+
+
+<h1>
+
+Bonjour,
+
+<span id="nomUtilisateur">
+
+Utilisateur
+
+</span>
+
+</h1>
+
+
+<p data-lang="descriptionDashboard">
+
+Tableau de bord administratif Aigle Royal
+
+</p>
+
+
+</div>
+
+
+
+
+
+<!-- LANGUE -->
+
+
+<div class="language-box">
+
+
+<select id="selectLangue">
+
+
+<option value="fr">
+
+🇫🇷 Français
+
+</option>
+
+
+<option value="en">
+
+🇬🇧 English
+
+</option>
+
+
+<option value="es">
+
+🇪🇸 Español
+
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+
+<!-- PROFIL -->
+
+
+<div class="profil">
+
+
+<img id="photoUtilisateur"
+src="image/LOGO-1.jpg"
+alt="Photo utilisateur">
+
+
+
+<div>
+
+
+<strong id="roleUtilisateur">
+
+Administrateur
+
+</strong>
+
+
+<br>
+
+
+<span>
+
+<i class="fa fa-circle"
+style="color:green;font-size:10px;">
+</i>
+
+Connecté
+
+</span>
+
+
+</div>
+
+
+
+<a href="index.html"
+title="Déconnexion">
+
+
+<i class="fa fa-right-from-bracket"></i>
+
+
+</a>
+
+
+</div>
+
+
+
+</header>
+
+
+
+
+
+
+
+
+
+<!-- STATISTIQUES -->
+
+
+<section class="stats">
+
+
+
+
+
+<div class="stat-card">
+
+<i class="fa fa-users"></i>
+
+<div>
+
+<h2 id="totalMembres">
+0
+</h2>
+
+
+<p data-lang="membres">
+Membres
+</p>
+
+</div>
+
+</div>
+
+
+
+
+
+
+<div class="stat-card">
+
+<i class="fa fa-user-shield"></i>
+
+<div>
+
+<h2 id="totalUtilisateurs">
+0
+</h2>
+
+
+<p data-lang="utilisateurs">
+Utilisateurs
+</p>
+
+</div>
+
+</div>
+
+
+
+
+
+
+<div class="stat-card">
+
+<i class="fa fa-calendar-check"></i>
+
+<div>
+
+<h2 id="totalPresences">
+0
+</h2>
+
+
+<p data-lang="presences">
+Présences
+</p>
+
+</div>
+
+</div>
+
+
+
+
+
+
+<div class="stat-card">
+
+<i class="fa fa-file-lines"></i>
+
+<div>
+
+<h2 id="totalRapports">
+0
+</h2>
+
+
+<p data-lang="rapports">
+Rapports
+</p>
+
+</div>
+
+</div>
+
+
+
+
+
+
+<div class="stat-card">
+
+<i class="fa fa-envelope"></i>
+
+<div>
+
+<h2 id="totalEmails">
+0
+</h2>
+
+
+<p data-lang="emails">
+Emails
+</p>
+
+</div>
+
+</div>
+
+
+
+
+
+
+<div class="stat-card">
+
+<i class="fa fa-video"></i>
+
+<div>
+
+<h2 id="totalReunions">
+0
+</h2>
+
+
+<p data-lang="reunions">
+Réunions
+</p>
+
+</div>
+
+</div>
+
+
+
+
+
+
+<div class="stat-card">
+
+<i class="fa fa-folder"></i>
+
+<div>
+
+<h2 id="totalDocuments">
+0
+</h2>
+
+
+<p data-lang="documents">
+Documents
+</p>
+
+</div>
+
+</div>
+
+
+
+
+
+
+<div class="stat-card">
+
+<i class="fa fa-comments"></i>
+
+<div>
+
+<h2 id="totalMessages">
+0
+</h2>
+
+
+<p data-lang="messages">
+Messages
+</p>
+
+</div>
+
+</div>
+
+
+
+
+
+
+<div class="stat-card">
+
+<i class="fa fa-money-bill"></i>
+
+<div>
+
+<h2 id="totalSalaires">
+0
+</h2>
+
+
+<p data-lang="salaires">
+Salaires
+</p>
+
+</div>
+
+</div>
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- GRAPHES -->
+
+
+<section class="charts">
+
+
+
+<div class="box">
+
+
+<h2 data-lang="statistiques">
+
+Statistiques globales
+
+</h2>
+
+
+
+<canvas id="statistiqueCercle"></canvas>
+
+
+
+</div>
+
+
+
+
+
+
+<div class="box">
+
+
+<h2 data-lang="resume">
+
+Résumé système
+
+</h2>
+
+
+<div id="resumeSysteme">
+
+
+<p>
+Chargement...
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+
+</section>
+<!-- ACTIONS RAPIDES -->
+
+
+<section class="box">
+
+
+<h2 data-lang="actions">
+
+Actions rapides
+
+</h2>
+
+
+
+<div class="actions">
+
+
+
+<a href="membres.html">
+
+<i class="fa fa-user-plus"></i>
+
+<span data-lang="ajouterMembre">
+
+Ajouter membre
+
+</span>
+
+</a>
+
+
+
+
+
+<a href="rapports.html">
+
+<i class="fa fa-file-circle-plus"></i>
+
+<span data-lang="creerRapport">
+
+Créer rapport
+
+</span>
+
+</a>
+
+
+
+
+
+<a href="documents.html">
+
+<i class="fa fa-upload"></i>
+
+<span data-lang="publierDocument">
+
+Publier document
+
+</span>
+
+</a>
+
+
+
+
+
+
+<a href="messages.html">
+
+<i class="fa fa-message"></i>
+
+<span data-lang="envoyerMessage">
+
+Message
+
+</span>
+
+</a>
+
+
+
+
+
+
+<a href="reunions.html">
+
+<i class="fa fa-video"></i>
+
+<span data-lang="creerReunion">
+
+Réunion
+
+</span>
+
+</a>
+
+
+
+
+
+
+<a href="emails.html">
+
+<i class="fa fa-envelope"></i>
+
+<span data-lang="envoyerEmail">
+
+Email
+
+</span>
+
+</a>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- INFORMATIONS -->
+
+
+<section class="grid">
+
+
+
+
+
+
+<div class="box">
+
+
+<h2>
+
+<i class="fa fa-clock"></i>
+
+
+<span data-lang="activites">
+
+Activités récentes
+
+</span>
+
+
+</h2>
+
+
+
+<ul id="activites">
+
+
+</ul>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="box">
+
+
+<h2>
+
+<i class="fa fa-file-lines"></i>
+
+
+<span data-lang="rapportsRecents">
+
+Rapports récents
+
+</span>
+
+
+</h2>
+
+
+<div id="rapportsRecents">
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="box">
+
+
+<h2>
+
+<i class="fa fa-folder"></i>
+
+
+<span data-lang="documentsRecents">
+
+Documents récents
+
+</span>
+
+
+</h2>
+
+
+<div id="documentsRecents">
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="box">
+
+
+<h2>
+
+<i class="fa fa-comments"></i>
+
+
+<span data-lang="messagesRecents">
+
+Messages récents
+
+</span>
+
+
+</h2>
+
+
+<div id="messagesRecents">
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="box">
+
+
+<h2>
+
+<i class="fa fa-video"></i>
+
+
+<span data-lang="reunionsProchaines">
+
+Réunions prochaines
+
+</span>
+
+
+</h2>
+
+
+<div id="reunionsRecentes">
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="box">
+
+
+<h2>
+
+<i class="fa fa-bell"></i>
+
+
+Notifications
+
+</h2>
+
+
+<div id="notifications">
+
+
+<p>
+Aucune notification
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<footer>
+
+
+© Aigle Royal Bureaux Management
+
+
+<br>
+
+
+IGUNDA SADOKI BENEDICTION
+
+
+</footer>
+
+
+
+
+
+
+</main>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- SCRIPTS -->
+
+
+<script src="js/config.js"></script>
+
+<script src="js/app.js"></script>
+
+<script src="js/dashboard.js"></script>
+
+<script src="js/langue.js"></script>
+
+
+
+</body>
+
+
+</html>

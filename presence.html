@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aigle Royal | Présences</title>
+
+
+<link rel="stylesheet" href="css/style.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+<div class="dashboard">
+
+
+
+<aside class="sidebar">
+
+
+<div class="logo-box">
+
+
+<img src="image/LOGO-1.jpg">
+
+
+<h2>
+AIGLE ROYAL
+</h2>
+
+
+<span>
+BUREAUX
+</span>
+
+
+</div>
+
+
+
+
+<ul class="menu">
+
+
+<li>
+
+<a href="dashboard.html">
+
+<i class="fas fa-home"></i>
+
+Tableau de bord
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="membres.html">
+
+<i class="fas fa-users"></i>
+
+Membres
+
+</a>
+
+</li>
+
+
+
+
+<li class="active">
+
+<a href="presence.html">
+
+<i class="fas fa-calendar-check"></i>
+
+Présences
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="rapports.html">
+
+<i class="fas fa-file"></i>
+
+Rapports
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="emails.html">
+
+<i class="fas fa-envelope"></i>
+
+Emails
+
+</a>
+
+</li>
+
+
+</ul>
+
+
+
+<div class="sidebar-bottom">
+
+
+<button class="logout-btn" onclick="logout()">
+
+
+<i class="fas fa-power-off"></i>
+
+
+Déconnexion
+
+
+</button>
+
+
+</div>
+
+
+</aside>
+
+
+
+
+
+
+
+<main class="main-content">
+
+
+
+<div class="topbar">
+
+
+<div class="welcome-box">
+
+
+<h2>
+Gestion des présences
+</h2>
+
+
+<p>
+Suivi quotidien du personnel
+</p>
+
+
+</div>
+
+
+
+
+<div class="profile">
+
+
+<img id="userPhoto"
+src="image/LOGO-1.jpg">
+
+
+<div>
+
+
+<strong id="userName">
+Utilisateur
+</strong>
+
+
+<small id="userRole">
+Rôle
+</small>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<section class="form-container">
+
+
+
+<h2>
+
+<i class="fas fa-calendar"></i>
+
+Nouvelle présence
+
+</h2>
+
+
+
+<br>
+
+
+
+<div class="form-grid">
+
+
+
+<div class="form-group">
+
+
+<label>
+Date
+</label>
+
+
+<input 
+type="date"
+id="datePresence">
+
+
+</div>
+
+
+
+</div>
+
+
+
+<br>
+
+
+
+<button class="btn btn-primary"
+onclick="chargerMembres()">
+
+
+<i class="fas fa-users"></i>
+
+Charger les membres
+
+
+</button>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<section class="dashboard-card">
+
+
+<div class="card-header">
+
+
+<h2>
+
+<i class="fas fa-check-circle"></i>
+
+Pointage
+
+</h2>
+
+
+</div>
+
+
+
+
+<div class="card-body">
+
+
+<div class="table-container">
+
+
+<table>
+
+
+<thead>
+
+
+<tr>
+
+
+<th>
+Nom
+</th>
+
+
+<th>
+Fonction
+</th>
+
+
+<th>
+Présent
+</th>
+
+
+<th>
+Absent
+</th>
+
+
+<th>
+Retard
+</th>
+
+
+<th>
+Permission
+</th>
+
+
+</tr>
+
+
+</thead>
+
+
+
+<tbody id="tablePresence">
+
+
+</tbody>
+
+
+</table>
+
+
+</div>
+<!-- JUSTIFICATION ABSENCE -->
+
+<div class="form-group">
+
+<label>
+
+Justification
+
+</label>
+
+
+<textarea
+
+id="justification"
+
+rows="4"
+
+placeholder="Écrire la justification en cas d'absence...">
+
+</textarea>
+
+
+</div>
+
+
+<br>
+
+
+
+<button class="btn btn-success"
+onclick="enregistrerPresence()">
+
+
+
+<i class="fas fa-save"></i>
+
+
+Enregistrer
+
+
+</button>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="dashboard-card">
+
+
+<div class="card-header">
+
+
+<h2>
+
+Historique
+
+</h2>
+
+
+</div>
+
+
+
+<div class="card-body">
+
+
+<div class="table-container">
+
+
+<table>
+
+
+<thead>
+
+
+<tr>
+
+<th>Date</th>
+
+<th>Nom</th>
+
+<th>Fonction</th>
+
+<th>Statut</th>
+
+
+</tr>
+
+
+</thead>
+
+
+<tbody id="historiquePresence">
+
+
+</tbody>
+
+
+</table>
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<footer class="footer">
+
+
+<p>
+© 2026 AIGLE ROYAL BUREAUX
+</p>
+
+
+</footer>
+
+
+
+</main>
+
+
+
+</div>
+
+
+
+
+
+<script src="js/config.js"></script>
+
+<script src="js/app.js"></script>
+
+<script src="js/presence.js"></script>
+
+<script src="js/langue.js"></script>
+
+</body>
+
+</html>

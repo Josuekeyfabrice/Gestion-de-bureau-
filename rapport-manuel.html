@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aigle Royal Bureaux - Nouveau Rapport</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+<link rel="stylesheet" href="css/style.css">
+
+
+</head>
+
+
+<body>
+
+
+<div class="dashboard">
+
+
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+
+<div class="logo-box">
+
+
+<img src="image/LOGO-1.jpg">
+
+
+<h2>AIGLE ROYAL</h2>
+
+
+<span>BUREAUX</span>
+
+
+</div>
+
+
+
+<ul class="menu">
+
+
+<li>
+
+<a href="dashboard.html">
+
+<i class="fas fa-house"></i>
+
+Tableau de bord
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="presence.html">
+
+<i class="fas fa-user-check"></i>
+
+Présences
+
+</a>
+
+</li>
+
+
+
+<li class="active">
+
+<a href="rapport-manuel.html">
+
+<i class="fas fa-file-pen"></i>
+
+Nouveau Rapport
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="rapports.html">
+
+<i class="fas fa-folder"></i>
+
+Archives Rapports
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="emails.html">
+
+<i class="fas fa-envelope"></i>
+
+Emails
+
+</a>
+
+</li>
+
+
+</ul>
+
+
+</aside>
+
+
+
+
+
+
+<!-- CONTENU -->
+
+
+<main class="main-content">
+
+
+
+<header class="topbar">
+<div class="language-box">
+
+<i class="fas fa-language"></i>
+
+<select id="languageSelect">
+
+<option value="fr">Français</option>
+
+<option value="en">English</option>
+
+<option value="sw">Kiswahili</option>
+
+</select>
+
+</div>
+
+<div class="welcome-box">
+
+
+<h2>
+
+📝 Nouveau Rapport
+
+</h2>
+
+
+<p>
+
+Rédaction et archivage administratif
+
+</p>
+
+
+</div>
+
+
+</header>
+
+
+
+
+
+
+
+<section class="form-container">
+
+
+
+<h2>
+
+Informations du rapport
+
+</h2>
+
+
+<br>
+
+
+
+<div class="form-group">
+
+
+<label>
+
+Titre du rapport
+
+</label>
+
+
+<input
+
+type="text"
+
+id="titreRapport"
+
+placeholder="Exemple : Rapport journalier du bureau">
+
+
+</div>
+
+
+
+
+
+
+<div class="form-group">
+
+
+<label>
+
+Auteur
+
+</label>
+
+
+<input
+
+type="text"
+
+id="auteurRapport"
+
+value="Secrétariat Aigle Royal">
+
+
+</div>
+
+
+
+
+
+
+<div class="form-group">
+
+
+<label>
+
+Date
+
+</label>
+
+
+<input
+
+type="text"
+
+id="dateRapport"
+
+readonly>
+
+
+</div>
+
+
+
+
+
+
+<div class="form-group">
+
+
+<label>
+
+Contenu du rapport
+
+</label>
+
+
+
+<textarea
+
+id="contenuRapport"
+
+rows="15"
+
+placeholder="Écrivez votre rapport ici..."
+
+></textarea>
+
+
+</div>
+
+
+
+
+
+
+
+<button
+
+class="btn btn-primary"
+
+onclick="enregistrerRapport()">
+
+
+
+<i class="fas fa-save"></i>
+
+
+Enregistrer
+
+
+</button>
+
+
+
+
+
+<button
+
+class="btn btn-success"
+
+onclick="imprimerRapport()">
+
+
+
+<i class="fas fa-print"></i>
+
+
+Imprimer / PDF
+
+
+</button>
+
+
+
+
+<button
+
+class="btn btn-danger"
+
+onclick="envoyerRapportEmail()">
+
+
+
+<i class="fas fa-paper-plane"></i>
+
+
+Envoyer Email
+
+
+</button>
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+<footer class="footer">
+
+
+© 2026 Aigle Royal Bureaux
+
+
+</footer>
+
+
+
+
+</main>
+
+
+</div>
+
+
+
+
+
+<script src="js/rapport-manuel.js"></script>
+
+<script src="js/langue.js"></script>
+</body>
+
+</html>

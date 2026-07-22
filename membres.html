@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aigle Royal | Membres</title>
+
+
+<link rel="stylesheet" href="css/style.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+<div class="dashboard">
+
+
+<aside class="sidebar">
+
+
+<div class="logo-box">
+
+<img src="image/LOGO-1.jpg">
+
+<h2>AIGLE ROYAL</h2>
+
+<span>BUREAUX</span>
+
+</div>
+
+
+
+<ul class="menu">
+
+
+<li>
+
+<a href="dashboard.html">
+
+<i class="fas fa-home"></i>
+
+Tableau de bord
+
+</a>
+
+</li>
+
+
+
+<li class="active">
+
+<a href="membres.html">
+
+<i class="fas fa-users"></i>
+
+Membres
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="presence.html">
+
+<i class="fas fa-calendar-check"></i>
+
+Présences
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="rapports.html">
+
+<i class="fas fa-file"></i>
+
+Rapports
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="emails.html">
+
+<i class="fas fa-envelope"></i>
+
+Emails
+
+</a>
+
+</li>
+
+
+</ul>
+
+
+
+
+<div class="sidebar-bottom">
+
+
+<button class="logout-btn" onclick="logout()">
+
+<i class="fas fa-power-off"></i>
+
+Déconnexion
+
+</button>
+
+
+</div>
+
+
+</aside>
+
+
+
+
+
+
+<main class="main-content">
+
+
+
+<div class="topbar">
+
+
+<div class="welcome-box">
+
+<h2>
+
+Gestion des membres
+
+</h2>
+
+
+<p>
+
+Administration du personnel Aigle Royal
+
+</p>
+
+
+</div>
+
+
+
+<div class="profile">
+
+
+<img id="userPhoto"
+src="image/LOGO-1.jpg">
+
+
+<div>
+
+<strong id="userName">
+
+Utilisateur
+
+</strong>
+
+
+<small id="userRole">
+
+Rôle
+
+</small>
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+<section class="form-container">
+
+
+<h2>
+
+<i class="fas fa-user-plus"></i>
+
+Ajouter un membre
+
+</h2>
+
+
+<br>
+
+
+<div class="form-grid">
+
+
+<div class="form-group">
+
+<label>
+Nom complet
+</label>
+
+
+<input 
+type="text"
+id="nom"
+placeholder="Nom du membre">
+
+
+</div>
+
+
+
+
+<div class="form-group">
+
+<label>
+Fonction
+</label>
+
+
+<input
+type="text"
+id="fonction"
+placeholder="Ex: Directeur">
+
+
+</div>
+
+
+
+
+<div class="form-group">
+
+<label>
+Téléphone
+</label>
+
+
+<input
+type="tel"
+id="telephone"
+placeholder="Téléphone">
+
+
+</div>
+
+
+
+
+<div class="form-group">
+
+<label>
+Email
+</label>
+
+
+<input
+type="email"
+id="email"
+placeholder="Email">
+
+
+</div>
+
+
+
+</div>
+
+
+
+<br>
+
+
+<button class="btn btn-primary"
+onclick="ajouterMembre()">
+
+
+<i class="fas fa-save"></i>
+
+Enregistrer
+
+
+</button>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="dashboard-card">
+
+
+<div class="card-header">
+
+
+<h2>
+
+<i class="fas fa-users"></i>
+
+Liste des membres
+
+</h2>
+
+
+</div>
+
+
+
+<div class="card-body">
+
+
+<div class="filter-bar">
+
+
+<input 
+class="search-box"
+type="search"
+id="recherche"
+placeholder="Rechercher un membre...">
+
+
+</div>
+
+
+
+
+
+<div class="table-container">
+
+
+<table>
+
+
+<thead>
+
+
+<tr>
+
+<th>
+Nom
+</th>
+
+
+<th>
+Fonction
+</th>
+
+
+<th>
+Téléphone
+</th>
+
+
+<th>
+Email
+</th>
+
+
+<th>
+Actions
+</th>
+
+
+</tr>
+
+
+</thead>
+
+
+
+<tbody id="tableMembres">
+
+
+</tbody>
+
+
+</table>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<footer class="footer">
+
+
+<p>
+
+© 2026 AIGLE ROYAL BUREAUX
+
+</p>
+
+
+</footer>
+
+
+
+
+</main>
+
+
+</div>
+
+
+
+
+
+<script src="js/config.js"></script>
+
+<script src="js/app.js"></script>
+
+<script src="js/membres.js"></script>
+
+<script src="js/langue.js"></script>
+
+</body>
+
+</html>

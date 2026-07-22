@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>
+Aigle Royal | Messages internes
+</title>
+
+
+<link rel="stylesheet" href="css/style.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+
+<div class="dashboard">
+
+
+<aside class="sidebar">
+
+
+<div class="logo-box">
+
+<img src="image/LOGO-1.jpg">
+
+<h2>
+AIGLE ROYAL
+</h2>
+
+<span>
+MESSAGERIE INTERNE
+</span>
+
+
+</div>
+
+
+
+
+<ul class="menu">
+
+
+<li>
+<a href="dashboard.html">
+
+<i class="fa fa-home"></i>
+
+Dashboard
+
+</a>
+</li>
+
+
+
+<li class="active">
+
+<a href="messages.html">
+
+<i class="fa fa-comments"></i>
+
+Messages
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="utilisateurs.html">
+
+<i class="fa fa-user-shield"></i>
+
+Utilisateurs
+
+</a>
+
+</li>
+
+
+</ul>
+
+
+</aside>
+
+
+
+
+
+
+<main class="main-content">
+
+
+
+<div class="topbar">
+
+<div>
+
+<h1>
+Messages internes
+</h1>
+
+<p>
+Communication entre membres du bureau
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- ENVOI MESSAGE -->
+
+
+<div class="form-container">
+
+
+<h2>
+
+<i class="fa fa-paper-plane"></i>
+
+Nouveau message
+
+</h2>
+
+
+
+<form id="formMessage">
+
+
+
+
+
+<label>
+Destinataire
+</label>
+
+
+<select id="destinataire">
+
+</select>
+
+
+
+
+
+
+
+<label>
+Message
+</label>
+
+
+<textarea
+
+id="contenuMessage"
+
+rows="5"
+
+placeholder="Écrire votre message..."
+
+required>
+
+</textarea>
+
+
+
+
+
+
+
+<label>
+Fichier joint
+</label>
+
+
+<input
+
+type="file"
+
+id="fichierMessage"
+
+accept="image/*,.pdf,.doc,.docx">
+
+
+
+
+
+
+<br><br>
+
+
+<button class="btn btn-primary">
+
+<i class="fa fa-send"></i>
+
+Envoyer
+
+</button>
+
+
+
+</form>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- AUDIO -->
+
+
+<div class="dashboard-card">
+
+
+<div class="card-header">
+
+<h2>
+
+<i class="fa fa-microphone"></i>
+
+Message vocal
+
+</h2>
+
+</div>
+
+
+
+<div class="card-body">
+
+
+<button id="startAudio"
+class="btn btn-success">
+
+<i class="fa fa-circle"></i>
+
+Enregistrer
+
+</button>
+
+
+
+<button id="stopAudio"
+class="btn btn-danger"
+disabled>
+
+<i class="fa fa-stop"></i>
+
+Arrêter
+
+</button>
+
+
+<audio id="audioLecture"
+controls>
+
+</audio>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- HISTORIQUE -->
+
+
+<div class="dashboard-card">
+
+
+<div class="card-header">
+
+
+<h2>
+
+<i class="fa fa-history"></i>
+
+Historique messages
+
+</h2>
+
+
+</div>
+
+
+
+
+
+<div class="card-body">
+
+
+<div id="listeMessages">
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+</main>
+
+
+</div>
+
+
+
+
+
+
+<script src="js/config.js"></script>
+
+<script src="js/app.js"></script>
+
+<script src="js/messages.js"></script>
+
+<script src="js/langue.js"></script>
+</body>
+
+
+</html>
